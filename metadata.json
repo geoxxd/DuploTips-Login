@@ -1,0 +1,8 @@
+{
+  "name": "DuploTips Login",
+  "description": "Tela de login moderna e fluida com efeito pulse e gradient blobs",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
